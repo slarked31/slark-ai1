@@ -1,0 +1,19 @@
+[project]
+name = "slark-ai"
+version = "1.0.0"
+description = "Slark AI — персональный ИИ-ассистент для Android"
+requires-python = ">=3.9"
+dependencies = [
+    "flet==0.28.3",
+]
+
+[tool.flet]
+org = "com.slarkai"
+product = "Slark AI"
+company = "Slark"
+copyright = "Copyright (C) 2026 Slark AI"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.READ_EXTERNAL_STORAGE" = true
+"android.permission.READ_MEDIA_IMAGES" = true
